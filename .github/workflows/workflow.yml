@@ -1,3 +1,5 @@
+name: test echo
+on: [push]
 jobs:
   echo_job:
     runs-on: ubuntu-latest
